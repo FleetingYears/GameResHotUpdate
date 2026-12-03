@@ -1,0 +1,42 @@
+# Unity generated state
+/client/[Ll]ibrary/
+/client/[Tt]emp/
+/client/[Oo]bj/
+/client/[Ll]ogs/
+/client/[Uu]ser[Ss]ettings/
+/client/[Bb]uild/
+/client/[Bb]uilds/
+/client/[Mm]emoryCaptures/
+/client/[Rr]ecordings/
+
+# IDE generated files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+
+# Unity and platform generated files
+*.csproj.meta
+*.sln.meta
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.apk
+*.aab
+*.app
+*.ipa
+*.unitypackage
+
+# OS files
+.DS_Store
+Thumbs.db
